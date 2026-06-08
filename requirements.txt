@@ -1,0 +1,5 @@
+# Only these third-party packages are used (plus the Python standard library).
+# No agent/LLM framework — the orchestration is hand-built.
+openai>=1.40
+pydantic>=2.5
+# httpx is pulled in transitively by openai; requests is not required.
